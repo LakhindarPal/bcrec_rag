@@ -1,0 +1,7 @@
+chromadb
+llama-index
+llama-index-embeddings-huggingface
+llama-index-llms-google-genai
+llama-index-vector-stores-chroma
+python-dotenv
+streamlit
